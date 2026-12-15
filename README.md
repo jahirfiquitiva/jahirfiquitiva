@@ -77,7 +77,7 @@ If you are interested in knowing which tools I use, you can [check out my **uses
 <summary>✨&nbsp;&nbsp;&nbsp;<b>GitHub Activity</b></summary>
 <br/>
 <ol>
-<li>❌ Merged PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/188">#188</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li><li>💪 Opened PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/188">#188</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li><li>❌ Merged PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/187">#187</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li><li>💪 Opened PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/187">#187</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li><li>❌ Merged PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/182">#182</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li>
+<li>💪 Opened PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/192">#192</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li><li>❌ Merged PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/188">#188</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li><li>💪 Opened PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/188">#188</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li><li>❌ Merged PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/187">#187</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li><li>💪 Opened PR <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry/pull/187">#187</a> in <a href="https://github.com/Seeed-Projects/reterminal-sticky-playground-registry">Seeed-Projects/reterminal-sticky-playground-registry</a></li>
 <li><a href="https://gitstalk.netlify.app/jahirfiquitiva"><i>More…</i></a></li>
 </ol>
 </details>
@@ -86,12 +86,12 @@ If you are interested in knowing which tools I use, you can [check out my **uses
 <summary>💿&nbsp;&nbsp;&nbsp;<b>Spotify Activity</b></summary>
 <br/>
 <div>
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=jahir-fiquitiva&redirect=true" target="_blank">
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=jahir-fiquitiva&cover_image=true&theme=natemoo-re&show_offline=true&background_color=ffffff&interchange=true&bar_color=3867d6&bar_color_cover=true" alt="Song currently playing on Spotify" />
-</a>
-<br/>
 <a href="https://tunez.jahir.dev" target="_blank">
-<img src="https://spotify-recently-played-readme.vercel.app/api?user=jahir-fiquitiva&unique=true" alt="Recently played songs on Spotify" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jahir-fiquitiva&amp;theme=dark&amp;count=6&amp;width=360&amp;radius=12&amp;accent_color=20d75f&amp;logo_color=20d75f" />
+<source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jahir-fiquitiva&amp;theme=light&amp;count=6&amp;width=360&amp;radius=12&amp;accent_color=20d75f&amp;logo_color=20d75f" />
+<img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jahir-fiquitiva&amp;theme=dark&amp;count=6&amp;width=360&amp;radius=12&amp;accent_color=20d75f&amp;logo_color=20d75f" alt="Spotify recently played" width="360" />
+</picture>
 </a>
 </div>
 </details>
