@@ -86,12 +86,12 @@ If you are interested in knowing which tools I use, you can [check out my **uses
 	<summary>💿&nbsp;&nbsp;&nbsp;<b>Spotify Activity</b></summary>
 	<br/>
   <div>
-    <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=jahir-fiquitiva&redirect=true" target="_blank">
-  		<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=jahir-fiquitiva&cover_image=true&theme=natemoo-re&show_offline=true&background_color=ffffff&interchange=true&bar_color=3867d6&bar_color_cover=true" alt="Song currently playing on Spotify" />
-  	</a>
-    <br/>
   	<a href="https://tunez.jahir.dev" target="_blank">
-  		<img src="https://spotify-recently-played-readme.vercel.app/api?user=jahir-fiquitiva&unique=true" alt="Recently played songs on Spotify" />
+  		<picture>
+		  <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jahir-fiquitiva&amp;theme=dark&amp;count=6&amp;width=360&amp;radius=12&amp;accent_color=20d75f&amp;logo_color=20d75f" />
+		  <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jahir-fiquitiva&amp;theme=light&amp;count=6&amp;width=360&amp;radius=12&amp;accent_color=20d75f&amp;logo_color=20d75f" />
+		  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jahir-fiquitiva&amp;theme=dark&amp;count=6&amp;width=360&amp;radius=12&amp;accent_color=20d75f&amp;logo_color=20d75f" alt="Spotify recently played" width="360" />
+		</picture>
   	</a>
   </div>
 </details>
